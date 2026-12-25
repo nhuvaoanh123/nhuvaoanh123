@@ -1,6 +1,6 @@
 # An Dao
 
-Senior Test Engineer, Embedded Systems and Functional Safety. Stuttgart area, open to roles in all of Germany.
+Senior Test Engineer, Embedded Systems and Functional Safety. Stuttgart area, open to roles in all of Germany, available now.
 
 I test and verify embedded software: HiL and SiL test benches, test automation in Python, CAN and UDS diagnostics, ISO 26262 verification. I also write the C, C++ and Rust code under test.
 
